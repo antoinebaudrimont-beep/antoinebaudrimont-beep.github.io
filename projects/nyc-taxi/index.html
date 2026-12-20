@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://antoinebaudrimont-beep.github.io/projects/nyc-taxi/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://antoinebaudrimont-beep.github.io/projects/nyc-taxi/">
+  <meta property="og:title" content="NYC Taxi Mobility Analytics — Antoine Baudrimont, PhD">
+  <meta property="og:description" content="A year of New York City Yellow Taxi activity, from neighborhood travel patterns to recorded charges.">
+  <meta property="og:image" content="https://antoinebaudrimont-beep.github.io/assets/share.png">
+  <meta property="og:image:alt" content="Antoine Baudrimont, PhD">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NYC Taxi Mobility Analytics — Antoine Baudrimont, PhD">
+  <meta name="twitter:description" content="A year of New York City Yellow Taxi activity, from neighborhood travel patterns to recorded charges.">
+  <meta name="twitter:image" content="https://antoinebaudrimont-beep.github.io/assets/share.png">
+  <meta name="twitter:image:alt" content="Antoine Baudrimont, PhD">
+  <title>NYC Taxi Mobility Analytics — Antoine Baudrimont, PhD</title>
+  <meta name="description" content="A year of New York City Yellow Taxi activity, from neighborhood travel patterns to recorded charges.">
+  <link rel="alternate" hreflang="en" href="https://antoinebaudrimont-beep.github.io/projects/nyc-taxi/">
+  <link rel="alternate" hreflang="de-AT" href="https://antoinebaudrimont-beep.github.io/de/projekte/nyc-taxi/">
+  <link rel="alternate" hreflang="fr" href="https://antoinebaudrimont-beep.github.io/fr/projets/taxis-new-york/">
+  <link rel="alternate" hreflang="x-default" href="https://antoinebaudrimont-beep.github.io/projects/nyc-taxi/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script defer src="../../assets/js/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="/" aria-label="AB — Antoine Baudrimont, PhD">
+    <svg viewBox="-20 -20 40 40" aria-hidden="true"><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(0)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(30)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(60)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(90)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(120)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(150)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(180)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(210)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(240)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(270)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(300)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(330)"/></svg>AB
+  </a>
+  <nav class="sections" aria-label="Main navigation"><a href="/#projects">Projects</a><a href="/#skills">Skills</a><a href="/#background">Background</a><a href="/#contact">Contact</a></nav>
+  <nav class="languages" aria-label="Language"><a href="/projects/nyc-taxi/" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="/de/projekte/nyc-taxi/" lang="de-AT" hreflang="de-AT" aria-label="Deutsch">DE</a><a href="/fr/projets/taxis-new-york/" lang="fr" hreflang="fr" aria-label="Français">FR</a></nav>
+  <label class="theme" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z"/></svg>
+    <select aria-label="Appearance" id="theme">
+      <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
+    </select>
+  </label>
+</header>
+<main id="main" class="case">
+  <article>
+    <div class="mast">
+      <a href="/#projects">← Selected projects</a>
+      <strong>03 &nbsp; / &nbsp; SQL · PostgreSQL · Parquet</strong>
+    </div>
+    <h1>NYC Taxi Mobility Analytics</h1>
+    <p class="subtitle">A year of New York City Yellow Taxi activity, from neighborhood travel patterns to recorded charges.</p>
+    <section class="split lead">
+      <h2>Where does urban mobility change, how do journey patterns vary, and what drives recorded charges?</h2>
+      <div><p>Manhattan accounted for most of the summer decline and September recovery in 2024 Yellow Taxi activity. Yet the 25 busiest directional connections between zones captured less than 10% of eligible records in each period I studied.</p><p>Airport-related records stood out financially. They represented 10.2% of financially eligible records and 27.4% of signed net recorded charges. Counting trips alone would understate the airports’ contribution to recorded charges.</p></div>
+    </section>
+    <section class="glance">
+      <h2>Project at a glance</h2>
+      <dl><div><dt>analytical records in 2024</dt><dd>41.17 million</dd></div><div><dt>signed net recorded charges</dt><dd>$1.146 billion</dd></div><div><dt>Manhattan share of geographically eligible pickups</dt><dd>88.73%</dd></div><div><dt>observed monthly query speedup on the test system</dt><dd>80.73×</dd></div></dl>
+    </section>
+    <figure><a href="../../assets/figures/taxi/08a_geographical_contribution_waterfall.png" aria-label="Enlarge figure — Two waterfall charts show Manhattan contributing most of the drop from June to July and the rise from August to September."><img src="../../assets/figures/taxi/08a_geographical_contribution_waterfall.png" alt="Two waterfall charts show Manhattan contributing most of the drop from June to July and the rise from August to September."></a><figcaption><span>Changes in average daily records by pickup geography. Each bar contributes to the citywide net change. Source data from NYC TLC, 2024.</span> <a href="../../assets/figures/taxi/08a_geographical_contribution_waterfall.png">Enlarge figure</a></figcaption></figure>
+    <section class="split"><h2>Dataset and methodology</h2><div><p>I loaded twelve monthly NYC Taxi and Limousine Commission (TLC) Parquet files into PostgreSQL and built a star schema. Each row retains its source file and row number. I reconciled the import with the source files and validated six foreign keys across five dimensions, including both location roles.</p><p>I compared calendar-day averages across months, ranked directional zone pairs, measured travel-time distributions and summed signed charges. Each metric uses its own eligibility rules. For example, a record can count toward monthly activity even when its pickup zone is unknown.</p></div></section>
+    <section class="findings">
+      <h2>Key findings</h2>
+      
+      <section class="split"><h3>Manhattan drove the monthly changes</h3><div><p>Average daily records fell 15.87% from June to July, then rose 26.01% from August to September. Comparing daily averages accounts for the different lengths of the months. Manhattan contributed 95.27% of the net decline and 91.97% of the rebound.</p></div></section><section class="split"><h3>Pickups clustered more than routes</h3><div><p>Manhattan accounted for 36,402,024 of 41,023,463 geographically eligible pickups. Yet the 25 busiest directional pairs between different zones covered just 7.04% to 9.95% of eligible records across the four selected periods. A short route list misses most activity.</p></div><figure><a href="../../assets/figures/taxi/09h_cumulative_connection_coverage.png" aria-label="Enlarge figure — Cumulative coverage curves for four time windows show the top 25 directional connections covering 7.04% to 9.95% of eligible records."><img src="../../assets/figures/taxi/09h_cumulative_connection_coverage.png" alt="Cumulative coverage curves for four time windows show the top 25 directional connections covering 7.04% to 9.95% of eligible records."></a><figcaption><span>Ranked connections exclude same-zone trips. The denominator includes them. The four time windows cover selected hours only. Source data from NYC TLC, 2024.</span> <a href="../../assets/figures/taxi/09h_cumulative_connection_coverage.png">Enlarge figure</a></figcaption></figure></section><section class="split"><h3>Travel times varied by corridor and period</h3><div><p>For journeys of 1–2 miles from Penn Station to Times Square, the median rose from 10.6 minutes on weekday mornings to 17.6 minutes during weekend daytime. The 90th percentile rose from 20.0 to 29.7 minutes. These comparisons describe selected trips within each corridor.</p></div><figure><a href="../../assets/figures/taxi/10a_journey_duration_percentiles.png" aria-label="Enlarge figure — Median and 90th percentile journey times for eight directional corridors across four periods. Penn Station to Times Square takes longer during weekend daytime than on weekday mornings."><img src="../../assets/figures/taxi/10a_journey_duration_percentiles.png" alt="Median and 90th percentile journey times for eight directional corridors across four periods. Penn Station to Times Square takes longer during weekend daytime than on weekday mornings."></a><figcaption><span>Each corridor uses a fixed one-mile distance band with at least 100 eligible records per period. The bars show the median and the 90th percentile. Source data from NYC TLC, 2024.</span> <a href="../../assets/figures/taxi/10a_journey_duration_percentiles.png">Enlarge figure</a></figcaption></figure></section><section class="split"><h3>Airport trips accounted for a larger share of charges</h3><div><p>I classified a record as airport-related if either its pickup or drop-off zone served an airport. These records contributed $313.67 million of the $1.146 billion annual total. I retained negative adjustments when summing charges and used the same financially eligible population for the volume comparison.</p></div><figure><a href="../../assets/figures/taxi/11a_volume_financial_contribution.png" aria-label="Enlarge figure — Airport-related records account for 10.2% of records and 27.4% of signed net charges."><img src="../../assets/figures/taxi/11a_volume_financial_contribution.png" alt="Airport-related records account for 10.2% of records and 27.4% of signed net charges."></a><figcaption><span>Airport-related records have zone 1, 132 or 138 at either end. Signed totals retain negative adjustments. Source data from NYC TLC, 2024.</span> <a href="../../assets/figures/taxi/11a_volume_financial_contribution.png">Enlarge figure</a></figcaption></figure></section>
+    </section>
+    <section class="split"><h2>Validation and limitations</h2><div><p>All 41,169,720 source records reconciled with the import. Excluding 56 pickups outside 2024 left 41,169,664 analytical records. The data cover one year of Yellow Taxi activity at zone level, without GPS trajectories. They cannot establish recurring seasonality, unique journeys or unmet demand. Signed recorded charges do not establish settled payments or driver profit.</p><p>I tested two exclusions separately, removing 400,116 candidate matched negative records or all 733,884 Curb records with negative fare or total amounts. The broad monthly and borough patterns persisted. The matches cannot confirm journey identity. I did not test zone rankings, journey times or financial results for reversal sensitivity.</p></div></section>
+    <section class="split"><h2>Technical competencies</h2><p>Parquet ingestion, PostgreSQL relational modeling, data reconciliation, analytical SQL, window functions, percentile analysis and execution plan optimization.</p><section class="split"><h3>Faster queries, identical results</h3><div><p>I compared each optimized query with its original on the same 41,169,664 analytical records. All four CSV exports matched byte for byte, including row order.</p><p>A compact B-tree on pickup date and a partial B-tree on eligible pickup zones enabled index-only scans. A covering index supplied the journey query with the columns it needed. For financial segmentation, extended expression statistics improved group estimates and removed a large sort without another index.</p><p>Cache conditions were uncontrolled. The journey comparison used one baseline run at 4 MB and the median of three covering-index runs at 64 MB. Its 209.30× ratio combines changes in indexing and memory. All four timings are specific to these workloads and this hardware.</p><table><thead><tr><th scope="col">Query</th><th scope="col">Before (s)</th><th scope="col">After (s)</th><th scope="col">Observed ratio</th></tr></thead><tbody><tr><th scope="row">Monthly</th><td>191.413</td><td>2.371</td><td>80.73×</td></tr><tr><th scope="row">Geographic</th><td>189.848</td><td>2.374</td><td>79.98×</td></tr><tr><th scope="row">Journey</th><td>136.217</td><td>0.651</td><td>209.30×</td></tr><tr><th scope="row">Financial</th><td>280.252</td><td>38.665</td><td>7.25×</td></tr></tbody></table><details><summary>Execution conditions</summary><p>I used EXPLAIN ANALYZE on PostgreSQL 17.11 with an Apple M2 Pro, 32 GB of RAM and an external mechanical drive. Monthly, geographic and financial results compare medians of three runs per condition. The journey baseline ran once at 4 MB work_mem. The covering index ran three times at 64 MB, with the median reported. At 4 MB, the covering index had a three-run median of 0.949 seconds.</p></details></div><figure><a href="../../assets/figures/taxi/12_query_optimization.png" aria-label="Enlarge figure — Observed speedups for monthly, geographic, journey and financial queries were 80.73×, 79.98×, 209.30× and 7.25× respectively."><img src="../../assets/figures/taxi/12_query_optimization.png" alt="Observed speedups for monthly, geographic, journey and financial queries were 80.73×, 79.98×, 209.30× and 7.25× respectively."></a><figcaption><span>PostgreSQL 17.11, Apple M2 Pro, 32 GB RAM and external mechanical drive. Cache state was uncontrolled. Journey times compare one 4 MB baseline with the median of three 64 MB runs. Other bars compare medians of three runs per condition.</span> <a href="../../assets/figures/taxi/12_query_optimization.png">Enlarge figure</a></figcaption></figure></section></section>
+    <section class="split"><h2>Project information</h2><div><p>NYC Taxi and Limousine Commission · 2024 Yellow Taxi Trip Records. Analysis and figures by Antoine Baudrimont.</p><p><a href="https://github.com/antoinebaudrimont-beep/nyc-taxi-sql-analysis">View project on GitHub ↗</a></p><p><a download href="../../assets/reports/NYC_Yellow_Taxi_Mobility_2024.pdf">Download the management report (PDF, 8 pages)</a></p></div></section>
+  </article>
+</main>
+
+<div class="legal">
+  <small>Analytics is off on this site.</small>
+  <details><summary>Publisher and privacy</summary><p>Publisher and controller — Antoine Baudrimont, Vienna, Austria · antoine.baudrimont@gmail.com. This personal portfolio presents my professional background and projects.</p><p>I use GitHub Pages to deliver and secure this site. GitHub logs IP addresses for security and retains them as needed for that purpose. I use Google’s Gmail to respond to your enquiries. I keep your address and message for up to six months after resolution, longer only for ongoing professional correspondence or legal obligations (Article 6(1)(c) where required by law). These legitimate interests are the basis for processing under GDPR Article 6(1)(f). External sites have their own policies.</p><p>This browser stores your explicit theme choice until you select System or clear site data.</p><p>GitHub and Google may process data in the US. For covered transfers they use the EU–US Data Privacy Framework or EU standard contractual clauses. Contact me for details or copies.</p><p>You can request access, correction, erasure, restriction and portability where applicable, object to processing based on legitimate interests and complain to a supervisory authority such as the Austrian Data Protection Authority (dsb.gv.at).</p></details>
+</div>
+<footer><a href="/#projects">← Selected projects</a><a href="#main">Back to top ↑</a></footer>
+<dialog id="viewer" aria-label="Enlarged figure" aria-describedby="viewer-caption">
+  <div class="viewer-actions">
+    <button class="minus" aria-label="Zoom out" title="Zoom out">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <path d="M3 9H15" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+    </button>
+    <input type="range" id="magnification" aria-label="Magnification" step="any" max="200">
+    <button class="plus" aria-label="Zoom in" title="Zoom in">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <path d="M3 9H15M9 3V15" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+    </button>
+    <output for="magnification" aria-live="off">100%</output>
+    <button class="fit" aria-label="Fit to screen" title="Fit to screen">Fit</button>
+    <button class="native" aria-label="1:1 — Original resolution" title="Original resolution">1:1</button>
+    <button class="close" aria-label="Close figure" autofocus>
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M5 5L19 19M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <div class="canvas" tabindex="0" role="region" aria-label="Enlarged figure" aria-describedby="pan-help">
+    <img alt="" draggable="false">
+  </div>
+  <div class="viewer-notes">
+    <div>
+      <p id="viewer-caption" tabindex="0"></p>
+      <p class="guide"><span>Wheel to zoom · Drag or use arrow keys to pan · + / − to zoom</span><span>Pinch to zoom · Drag to pan</span></p>
+      <span id="pan-help" hidden>Use the arrow keys to pan and + or − to zoom. Press Escape to close.</span>
+    </div>
+    <div class="navigator" hidden>
+      <div class="overview" role="img" aria-label="Figure overview">
+        <img alt="" draggable="false"><span></span>
+      </div>
+    </div>
+  </div>
+</dialog>
+<script src="../../assets/js/viewer.js"></script>
+</body>
+</html>

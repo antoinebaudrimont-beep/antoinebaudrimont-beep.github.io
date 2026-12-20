@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://antoinebaudrimont-beep.github.io/projects/microscopy/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://antoinebaudrimont-beep.github.io/projects/microscopy/">
+  <meta property="og:title" content="Microscopy Infrastructure Data Analytics — Antoine Baudrimont, PhD">
+  <meta property="og:description" content="End-to-end data engineering, web scraping and AI-assisted metadata extraction.">
+  <meta property="og:image" content="https://antoinebaudrimont-beep.github.io/assets/share.png">
+  <meta property="og:image:alt" content="Antoine Baudrimont, PhD">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Microscopy Infrastructure Data Analytics — Antoine Baudrimont, PhD">
+  <meta name="twitter:description" content="End-to-end data engineering, web scraping and AI-assisted metadata extraction.">
+  <meta name="twitter:image" content="https://antoinebaudrimont-beep.github.io/assets/share.png">
+  <meta name="twitter:image:alt" content="Antoine Baudrimont, PhD">
+  <title>Microscopy Infrastructure Data Analytics — Antoine Baudrimont, PhD</title>
+  <meta name="description" content="End-to-end data engineering, web scraping and AI-assisted metadata extraction.">
+  <link rel="alternate" hreflang="en" href="https://antoinebaudrimont-beep.github.io/projects/microscopy/">
+  <link rel="alternate" hreflang="de-AT" href="https://antoinebaudrimont-beep.github.io/de/projekte/mikroskopie/">
+  <link rel="alternate" hreflang="fr" href="https://antoinebaudrimont-beep.github.io/fr/projets/microscopie/">
+  <link rel="alternate" hreflang="x-default" href="https://antoinebaudrimont-beep.github.io/projects/microscopy/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script defer src="../../assets/js/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="/" aria-label="AB — Antoine Baudrimont, PhD">
+    <svg viewBox="-20 -20 40 40" aria-hidden="true"><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(0)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(30)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(60)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(90)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(120)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(150)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(180)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(210)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(240)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(270)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(300)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(330)"/></svg>AB
+  </a>
+  <nav class="sections" aria-label="Main navigation"><a href="/#projects">Projects</a><a href="/#skills">Skills</a><a href="/#background">Background</a><a href="/#contact">Contact</a></nav>
+  <nav class="languages" aria-label="Language"><a href="/projects/microscopy/" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="/de/projekte/mikroskopie/" lang="de-AT" hreflang="de-AT" aria-label="Deutsch">DE</a><a href="/fr/projets/microscopie/" lang="fr" hreflang="fr" aria-label="Français">FR</a></nav>
+  <label class="theme" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z"/></svg>
+    <select aria-label="Appearance" id="theme">
+      <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
+    </select>
+  </label>
+</header>
+<main id="main" class="case">
+  <article>
+    <div class="mast">
+      <a href="/#projects">← Selected projects</a>
+      <strong>01 &nbsp; / &nbsp; Python · BeautifulSoup · LLMs</strong>
+    </div>
+    <h1>Microscopy Infrastructure Data Analytics</h1>
+    <p class="subtitle">End-to-end data engineering, web scraping and AI-assisted metadata extraction.</p>
+    <section class="split lead">
+      <h2>Can a language model recover microscope specifications that Python rules miss?</h2>
+      <div><p>I built a Python pipeline to turn 246 listings from eight synthetic research facilities into an inventory of 216 distinct instruments. A separate benchmark tested how well five approaches handled missing specifications and unfamiliar wording.</p><p>Using Apple Private Cloud Compute (PCC) when Python rules fell short increased coverage from 40 to 57 of 60 valid descriptions. The trade-off appeared on invalid inputs. Rules alone handled all ten correctly, while the combined approach handled five correctly.</p></div>
+    </section>
+    <section class="glance">
+      <h2>Project at a glance</h2>
+      <dl><div><dt>HTML pages</dt><dd>66</dd></div><div><dt>unique instruments</dt><dd>216</dd></div><div><dt>extraction approaches</dt><dd>5</dd></div><div><dt>best joint field accuracy</dt><dd>94.3%</dd></div></dl>
+    </section>
+    <figure><a href="../../assets/figures/microscopy/figure7_benchmark_comparison.png" aria-label="Enlarge figure — Figure 7 compares five approaches. Python with PCC covered 57 of 60 valid cases and correctly handled five of ten invalid inputs."><img src="../../assets/figures/microscopy/figure7_benchmark_comparison.png" alt="Figure 7 compares five approaches. Python with PCC covered 57 of 60 valid cases and correctly handled five of ten invalid inputs."></a><figcaption><span>Figure 7. Adding a fallback increased coverage. Python alone handled all ten invalid inputs correctly. No approach accepted an invalid input.</span> <a href="../../assets/figures/microscopy/figure7_benchmark_comparison.png">Enlarge figure</a></figcaption></figure>
+    <section class="split"><h2>Dataset and methodology</h2><div><p>I scraped 66 HTML pages, standardized the specifications and linked duplicate listings. I distinguished features explicitly listed as absent from those the sites left undocumented.</p><p>For the benchmark, I froze three versions of 20 examples and added ten invalid descriptions. I compared Python rules, local Qwen4 and Apple PCC, then tested each model as a fallback for cases the rules could not complete.</p></div><ol class="workflow" role="list"><li>Synthetic websites</li><li>Extraction</li><li>Normalization</li><li>Validation</li><li>Analysis</li></ol></section>
+    <section class="findings">
+      <h2>Key findings</h2>
+      <p class="highlight"><b>66.7% → 94.3%</b> Joint field accuracy rose by 27.7 percentage points based on the underlying counts. Python with Apple PCC matched 283 of 300 fields, up from 200 with Python alone.</p>
+      <section class="split"><h3>Accuracy, coverage and invalid inputs</h3><div><p>Each of 60 valid descriptions had five expected fields. Joint field accuracy requires both the correct status and value, with unanswered fields counting against the score. Coverage counts descriptions for which all five fields were returned.</p><p>Local Qwen4 was correct on all 210 fields it returned. That gives 100% accuracy among returned fields, but 90 unanswered fields bring joint accuracy down to 70.0%.</p><p>I scored invalid inputs separately. Only an explicit rejection or a valid request for review earned credit. No approach accepted an invalid input, but the validator blocked five PCC responses that failed to meet either requirement.</p><table><thead><tr><th scope="col">Approach</th><th scope="col">Joint accuracy</th><th scope="col">Correct / returned</th><th scope="col">Cases covered</th></tr></thead><tbody><tr><th scope="row">Rule-based Python</th><td>66.7%</td><td>200 / 200</td><td>40 / 60</td></tr><tr><th scope="row">Local Qwen4</th><td>70.0%</td><td>210 / 210</td><td>42 / 60</td></tr><tr><th scope="row">Apple PCC</th><td>81.3%</td><td>244 / 250</td><td>50 / 60</td></tr><tr><th scope="row">Python + Qwen4</th><td>88.3%</td><td>265 / 265</td><td>53 / 60</td></tr><tr><th scope="row">Python + Apple PCC</th><td>94.3%</td><td>283 / 285</td><td>57 / 60</td></tr></tbody></table><details><summary>Model configuration and computing time</summary><p>The local model was Qwen4-35B-A3B-oQ4e-mtp via oMLX on an M2 Pro with 32 GB of memory. Apple’s gateway reported pcc. Its underlying model revision and remote hardware are unknown.</p><p>Across 70 requests per model, summed request time was about 543 seconds locally and 106 seconds via PCC. The hybrids kept 40 complete Python predictions and reused 30 cached replies each. These runs cannot establish end-to-end hybrid latency.</p></details></div></section><section class="split"><h3>From listings to instruments</h3><div><p>The 246 listings represented 216 instruments. Counting their technologies yielded 236 associations, including 47 confocal and 40 widefield.</p></div><figure><a href="../../assets/figures/microscopy/figure2_technologies_by_facility.png" aria-label="Enlarge figure — Confocal and widefield microscopy lead the technology counts across eight fictional facilities."><img src="../../assets/figures/microscopy/figure2_technologies_by_facility.png" alt="Confocal and widefield microscopy lead the technology counts across eight fictional facilities."></a><figcaption><span>Figure 2. Technology counts by synthetic facility. One instrument can contribute to several categories.</span> <a href="../../assets/figures/microscopy/figure2_technologies_by_facility.png">Enlarge figure</a></figcaption></figure></section><section class="split"><h3>Missing or explicitly absent?</h3><div><p>The sites documented 73.4% of applicable specifications. They supplied 585 values and explicitly reported 146 absent features. Another 265 fields were undocumented. These figures measure how thoroughly the sites described equipment. Availability remains unknown.</p></div><figure><a href="../../assets/figures/microscopy/figure5_metadata_completeness.png" aria-label="Enlarge figure — Completeness by facility and specification, separating undocumented fields from those that do not apply."><img src="../../assets/figures/microscopy/figure5_metadata_completeness.png" alt="Completeness by facility and specification, separating undocumented fields from those that do not apply."></a><figcaption><span>Figure 5. The synthetic sites documented 731 of 996 applicable fields. The comparison excludes 84 inapplicable fields.</span> <a href="../../assets/figures/microscopy/figure5_metadata_completeness.png">Enlarge figure</a></figcaption></figure></section>
+    </section>
+    <section class="split"><h2>Validation and limitations</h2><div><p>All 1,080 integrated inventory fields matched the withheld ground truth, including omissions. The project includes 71 automated tests. I scored the separate AI benchmark against independently defined answers without correcting model predictions.</p><p>Of 300 expected benchmark fields, 240 were undocumented. Each model ran once on a different deployment. Replaying saved responses reproduced all 15 evaluation tables per experiment byte for byte. A fresh run or a real inventory could yield different results.</p></div></section>
+    <section class="split"><h2>Technical competencies</h2><p>Python, web scraping, HTML parsing, data cleaning and normalization, quality assessment, exploratory and statistical analysis, visualization, REST API integration, local LLM deployment, AI benchmarking, automated testing, reproducible workflows and Git version control.</p></section>
+    <section class="split"><h2>Project information</h2><div><p>Data engineering, data analytics and applied AI · Python · Completed</p><p><a href="https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic">View project on GitHub ↗</a></p><p><small><a href="../../assets/notices/microscopy.txt">Original project materials © 2026 Antoine Baudrimont · MIT license</a></small></p></div></section>
+  </article>
+</main>
+
+<div class="legal">
+  <small>Analytics is off on this site.</small>
+  <details><summary>Publisher and privacy</summary><p>Publisher and controller — Antoine Baudrimont, Vienna, Austria · antoine.baudrimont@gmail.com. This personal portfolio presents my professional background and projects.</p><p>I use GitHub Pages to deliver and secure this site. GitHub logs IP addresses for security and retains them as needed for that purpose. I use Google’s Gmail to respond to your enquiries. I keep your address and message for up to six months after resolution, longer only for ongoing professional correspondence or legal obligations (Article 6(1)(c) where required by law). These legitimate interests are the basis for processing under GDPR Article 6(1)(f). External sites have their own policies.</p><p>This browser stores your explicit theme choice until you select System or clear site data.</p><p>GitHub and Google may process data in the US. For covered transfers they use the EU–US Data Privacy Framework or EU standard contractual clauses. Contact me for details or copies.</p><p>You can request access, correction, erasure, restriction and portability where applicable, object to processing based on legitimate interests and complain to a supervisory authority such as the Austrian Data Protection Authority (dsb.gv.at).</p></details>
+</div>
+<footer><a href="/#projects">← Selected projects</a><a href="#main">Back to top ↑</a></footer>
+<dialog id="viewer" aria-label="Enlarged figure" aria-describedby="viewer-caption">
+  <div class="viewer-actions">
+    <button class="minus" aria-label="Zoom out" title="Zoom out">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <path d="M3 9H15" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+    </button>
+    <input type="range" id="magnification" aria-label="Magnification" step="any" max="200">
+    <button class="plus" aria-label="Zoom in" title="Zoom in">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <path d="M3 9H15M9 3V15" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+    </button>
+    <output for="magnification" aria-live="off">100%</output>
+    <button class="fit" aria-label="Fit to screen" title="Fit to screen">Fit</button>
+    <button class="native" aria-label="1:1 — Original resolution" title="Original resolution">1:1</button>
+    <button class="close" aria-label="Close figure" autofocus>
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M5 5L19 19M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <div class="canvas" tabindex="0" role="region" aria-label="Enlarged figure" aria-describedby="pan-help">
+    <img alt="" draggable="false">
+  </div>
+  <div class="viewer-notes">
+    <div>
+      <p id="viewer-caption" tabindex="0"></p>
+      <p class="guide"><span>Wheel to zoom · Drag or use arrow keys to pan · + / − to zoom</span><span>Pinch to zoom · Drag to pan</span></p>
+      <span id="pan-help" hidden>Use the arrow keys to pan and + or − to zoom. Press Escape to close.</span>
+    </div>
+    <div class="navigator" hidden>
+      <div class="overview" role="img" aria-label="Figure overview">
+        <img alt="" draggable="false"><span></span>
+      </div>
+    </div>
+  </div>
+</dialog>
+<script src="../../assets/js/viewer.js"></script>
+</body>
+</html>

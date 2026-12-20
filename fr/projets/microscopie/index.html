@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://antoinebaudrimont-beep.github.io/fr/projets/microscopie/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://antoinebaudrimont-beep.github.io/fr/projets/microscopie/">
+  <meta property="og:title" content="Analyse de données sur les infrastructures de microscopie — Antoine Baudrimont, PhD">
+  <meta property="og:description" content="Ingénierie des données de bout en bout, de la collecte sur le web à l’extraction de métadonnées assistée par IA.">
+  <meta property="og:image" content="https://antoinebaudrimont-beep.github.io/assets/share.png">
+  <meta property="og:image:alt" content="Antoine Baudrimont, PhD">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Analyse de données sur les infrastructures de microscopie — Antoine Baudrimont, PhD">
+  <meta name="twitter:description" content="Ingénierie des données de bout en bout, de la collecte sur le web à l’extraction de métadonnées assistée par IA.">
+  <meta name="twitter:image" content="https://antoinebaudrimont-beep.github.io/assets/share.png">
+  <meta name="twitter:image:alt" content="Antoine Baudrimont, PhD">
+  <title>Analyse de données sur les infrastructures de microscopie — Antoine Baudrimont, PhD</title>
+  <meta name="description" content="Ingénierie des données de bout en bout, de la collecte sur le web à l’extraction de métadonnées assistée par IA.">
+  <link rel="alternate" hreflang="en" href="https://antoinebaudrimont-beep.github.io/projects/microscopy/">
+  <link rel="alternate" hreflang="de-AT" href="https://antoinebaudrimont-beep.github.io/de/projekte/mikroskopie/">
+  <link rel="alternate" hreflang="fr" href="https://antoinebaudrimont-beep.github.io/fr/projets/microscopie/">
+  <link rel="alternate" hreflang="x-default" href="https://antoinebaudrimont-beep.github.io/projects/microscopy/">
+  <link rel="icon" type="image/svg+xml" href="../../../favicon.svg">
+  <link rel="stylesheet" href="../../../assets/css/site.css">
+  <script defer src="../../../assets/js/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header>
+  <a class="brand" href="/fr/" aria-label="AB — Antoine Baudrimont, PhD">
+    <svg viewBox="-20 -20 40 40" aria-hidden="true"><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(0)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(30)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(60)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(90)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(120)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(150)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(180)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(210)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(240)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(270)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(300)"/><ellipse rx="3.5" ry="11" cy="-9" transform="rotate(330)"/></svg>AB
+  </a>
+  <nav class="sections" aria-label="Navigation principale"><a href="/fr/#projects">Projets</a><a href="/fr/#skills">Compétences</a><a href="/fr/#background">Parcours</a><a href="/fr/#contact">Contact</a></nav>
+  <nav class="languages" aria-label="Langue"><a href="/projects/microscopy/" lang="en" hreflang="en" aria-label="English">EN</a><a href="/de/projekte/mikroskopie/" lang="de-AT" hreflang="de-AT" aria-label="Deutsch">DE</a><a href="/fr/projets/microscopie/" lang="fr" hreflang="fr" aria-label="Français" aria-current="page">FR</a></nav>
+  <label class="theme" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z"/></svg>
+    <select aria-label="Apparence" id="theme">
+      <option value="system">Système</option><option value="light">Clair</option><option value="dark">Sombre</option>
+    </select>
+  </label>
+</header>
+<main id="main" class="case">
+  <article>
+    <div class="mast">
+      <a href="/fr/#projects">← Sélection de projets</a>
+      <strong>01 &nbsp; / &nbsp; Python · BeautifulSoup · LLM</strong>
+    </div>
+    <h1>Analyse de données sur les infrastructures de microscopie</h1>
+    <p class="subtitle">Ingénierie des données de bout en bout, de la collecte sur le web à l’extraction de métadonnées assistée par IA.</p>
+    <section class="split lead">
+      <h2>Un modèle de langage peut-il repérer des caractéristiques de microscopes qui échappent aux règles écrites en Python ?</h2>
+      <div><p>J’ai développé une chaîne de traitement en Python pour dresser un inventaire de 216 instruments distincts à partir de 246 fiches provenant de huit centres de recherche fictifs. Dans un test distinct, j’ai comparé cinq méthodes d’extraction sur des fiches comportant des informations manquantes ou des formulations inhabituelles.</p><p>Sur les 60 descriptions valides, les règles Python seules ont permis de renseigner les cinq champs dans 40 cas. En faisant appel à Apple Private Cloud Compute (PCC) lorsque les règles ne suffisaient pas, j’ai obtenu les cinq champs dans 57 cas. En revanche, les règles seules ont traité correctement les dix entrées invalides, contre cinq avec la méthode hybride.</p></div>
+    </section>
+    <section class="glance">
+      <h2>Le projet en chiffres</h2>
+      <dl><div><dt>pages HTML</dt><dd>66</dd></div><div><dt>instruments distincts</dt><dd>216</dd></div><div><dt>méthodes d’extraction</dt><dd>5</dd></div><div><dt>Proportion la plus élevée de champs dont le statut et la valeur sont corrects</dt><dd>94,3 %</dd></div></dl>
+    </section>
+    <figure><a href="../../../assets/figures/microscopy/figure7_benchmark_comparison.png" aria-label="Agrandir la figure — La figure 7 compare cinq méthodes. Python avec PCC couvre 57 des 60 cas valides et traite correctement cinq des dix entrées invalides."><img src="../../../assets/figures/microscopy/figure7_benchmark_comparison.png" alt="La figure 7 compare cinq méthodes. Python avec PCC couvre 57 des 60 cas valides et traite correctement cinq des dix entrées invalides."></a><figcaption><span>Figure 7. Le recours à une méthode de secours améliore la couverture. Python seul a traité correctement les dix entrées invalides. Aucune méthode n’a accepté d’entrée invalide.</span> <a href="../../../assets/figures/microscopy/figure7_benchmark_comparison.png">Agrandir la figure</a></figcaption></figure>
+    <section class="split"><h2>Données et méthodes</h2><div><p>J’ai extrait les données de 66 pages HTML, harmonisé les caractéristiques et relié les fiches en double. J’ai distingué les caractéristiques explicitement signalées comme absentes de celles que les sites ne mentionnaient pas.</p><p>Pour le test, j’ai figé trois versions de chacun des 20 exemples et ajouté dix descriptions invalides. J’ai comparé les règles Python, Qwen4 en local et Apple PCC. J’ai ensuite testé chacun des deux modèles sur les cas que les règles Python ne permettaient pas de traiter intégralement.</p></div><ol class="workflow" role="list"><li>Sites fictifs</li><li>Extraction</li><li>Normalisation</li><li>Validation</li><li>Analyse</li></ol></section>
+    <section class="findings">
+      <h2>Principaux résultats</h2>
+      <p class="highlight"><b>66,7 % → 94,3 %</b> D’après les effectifs bruts, la proportion de champs dont le statut et la valeur étaient tous deux corrects a progressé de 27,7 points de pourcentage. Python avec Apple PCC a obtenu 283 réponses correctes sur 300 champs, contre 200 pour Python seul.</p>
+      <section class="split"><h3>Exactitude, couverture et entrées invalides</h3><div><p>Chacune des 60 descriptions valides comportait cinq champs attendus. Un champ ne compte comme correct que si le statut et la valeur sont exacts. Toute absence de réponse pénalise le score. La couverture correspond au nombre de descriptions pour lesquelles la méthode a renvoyé les cinq champs.</p><p>En local, Qwen4 a fourni 210 champs, tous corrects. Le taux de réussite atteint donc 100 % sur les champs renvoyés, mais tombe à 70,0 % sur l’ensemble des champs attendus du fait des 90 réponses manquantes.</p><p>J’ai évalué les entrées invalides séparément. Pour qu’une réponse soit jugée correcte, la méthode devait soit rejeter explicitement l’entrée, soit formuler une demande de vérification valide. Aucune méthode n’a accepté d’entrée invalide, mais le mécanisme de validation a bloqué cinq réponses de PCC qui ne satisfaisaient à aucun des deux critères.</p><table><thead><tr><th scope="col">Méthode</th><th scope="col">Statut et valeur corrects</th><th scope="col">Corrects / renvoyés</th><th scope="col">Cas couverts</th></tr></thead><tbody><tr><th scope="row">Règles Python</th><td>66,7 %</td><td>200 / 200</td><td>40 / 60</td></tr><tr><th scope="row">Qwen4 en local</th><td>70,0 %</td><td>210 / 210</td><td>42 / 60</td></tr><tr><th scope="row">Apple PCC</th><td>81,3 %</td><td>244 / 250</td><td>50 / 60</td></tr><tr><th scope="row">Python + Qwen4</th><td>88,3 %</td><td>265 / 265</td><td>53 / 60</td></tr><tr><th scope="row">Python + Apple PCC</th><td>94,3 %</td><td>283 / 285</td><td>57 / 60</td></tr></tbody></table><details><summary>Configuration des modèles et temps de calcul</summary><p>En local, j’ai utilisé Qwen4-35B-A3B-oQ4e-mtp via oMLX sur un M2 Pro doté de 32 Go de mémoire. La passerelle d’Apple indiquait « pcc ». La version exacte du modèle et le matériel distant restent inconnus.</p><p>Le temps cumulé des 70 requêtes par modèle était d’environ 543 secondes en local et 106 secondes via PCC. Chaque méthode hybride a conservé 40 prédictions Python complètes et réutilisé 30 réponses en cache. Ces essais ne permettent pas de mesurer la latence de bout en bout des méthodes hybrides.</p></details></div></section><section class="split"><h3>Des fiches aux instruments</h3><div><p>Les 246 fiches correspondaient à 216 instruments. J’ai recensé 236 associations entre instruments et technologies, dont 47 en microscopie confocale et 40 en microscopie à champ large.</p></div><figure><a href="../../../assets/figures/microscopy/figure2_technologies_by_facility.png" aria-label="Agrandir la figure — La microscopie confocale et la microscopie à champ large sont les techniques les plus représentées dans les huit centres fictifs."><img src="../../../assets/figures/microscopy/figure2_technologies_by_facility.png" alt="La microscopie confocale et la microscopie à champ large sont les techniques les plus représentées dans les huit centres fictifs."></a><figcaption><span>Figure 2. Décompte des technologies par centre fictif. Un instrument peut relever de plusieurs catégories.</span> <a href="../../../assets/figures/microscopy/figure2_technologies_by_facility.png">Agrandir la figure</a></figcaption></figure></section><section class="split"><h3>Caractéristique absente ou non documentée ?</h3><div><p>Les sites documentaient 73,4 % des caractéristiques applicables. Ils indiquaient 585 valeurs et signalaient explicitement l’absence de 146 caractéristiques. Les 265 autres champs restaient sans indication. Ces chiffres indiquent dans quelle mesure les équipements sont documentés. Leur disponibilité reste inconnue.</p></div><figure><a href="../../../assets/figures/microscopy/figure5_metadata_completeness.png" aria-label="Agrandir la figure — Exhaustivité par centre et par caractéristique, avec distinction entre les champs non documentés et les champs sans objet."><img src="../../../assets/figures/microscopy/figure5_metadata_completeness.png" alt="Exhaustivité par centre et par caractéristique, avec distinction entre les champs non documentés et les champs sans objet."></a><figcaption><span>Figure 5. Les sites fictifs documentaient 731 des 996 champs applicables. La comparaison exclut 84 champs sans objet.</span> <a href="../../../assets/figures/microscopy/figure5_metadata_completeness.png">Agrandir la figure</a></figcaption></figure></section>
+    </section>
+    <section class="split"><h2>Validation et limites</h2><div><p>Les 1 080 champs de l’inventaire consolidé concordaient avec la référence réservée à l’évaluation, y compris les omissions. Le projet comprend 71 tests automatisés. Pour le test distinct consacré à l’IA, j’ai évalué les prédictions sans les corriger, à partir de réponses établies indépendamment.</p><p>Sur les 300 champs attendus du test, 240 n’étaient pas documentés. Chaque modèle a été exécuté une fois, dans un environnement différent. En réutilisant les réponses enregistrées, j’ai reproduit les 15 tableaux d’évaluation de chaque expérience à l’octet près. Une nouvelle exécution ou un inventaire réel pourrait donner d’autres résultats.</p></div></section>
+    <section class="split"><h2>Compétences techniques</h2><p>Python, collecte de données web, analyse syntaxique du HTML, nettoyage et normalisation, évaluation de la qualité, analyses exploratoires et statistiques, visualisation, intégration d’API REST, déploiement local de LLM, comparaison de méthodes d’IA, tests automatisés, traitements reproductibles et gestion de versions avec Git.</p></section>
+    <section class="split"><h2>À propos du projet</h2><div><p>Ingénierie et analyse des données, IA appliquée · Python · Projet achevé</p><p><a href="https://github.com/antoinebaudrimont-beep/microscopy-infrastructure-synthetic">Voir le projet sur GitHub ↗</a></p><p><small><a href="../../../assets/notices/microscopy.txt">Contenus originaux du projet © 2026 Antoine Baudrimont · Licence MIT</a></small></p></div></section>
+  </article>
+</main>
+
+<div class="legal">
+  <small>La mesure d’audience est désactivée sur ce site.</small>
+  <details><summary>Mentions légales et confidentialité</summary><p>Éditeur et responsable du traitement — Antoine Baudrimont, Vienne, Autriche · antoine.baudrimont@gmail.com. Ce site personnel présente mon parcours professionnel et mes projets.</p><p>J’utilise GitHub Pages pour diffuser et sécuriser ce site. GitHub journalise les adresses IP et les conserve aussi longtemps que nécessaire à la sécurité. Je réponds à vos demandes via Gmail de Google. Je conserve votre adresse et votre message au maximum six mois après la clôture de la demande, sauf si un échange professionnel se poursuit ou si la loi l’impose (article 6, paragraphe 1, point c du RGPD). Ces intérêts légitimes fondent le traitement (article 6, paragraphe 1, point f du RGPD). Les sites externes appliquent leurs propres règles.</p><p>Ce navigateur mémorise le thème clair ou sombre jusqu’à ce que vous choisissiez « Système » ou effaciez les données du site.</p><p>GitHub et Google peuvent traiter des données aux États-Unis. Selon le cas, ils utilisent le cadre UE–États-Unis de protection des données ou les clauses contractuelles types de l’UE. Vous pouvez me demander des précisions ou une copie.</p><p>Vous pouvez demander l’accès, la rectification, l’effacement, la limitation et, le cas échéant, la portabilité de vos données, vous opposer aux traitements fondés sur un intérêt légitime et saisir une autorité de contrôle, notamment l’autorité autrichienne de protection des données (dsb.gv.at).</p></details>
+</div>
+<footer><a href="/fr/#projects">← Sélection de projets</a><a href="#main">Haut de page ↑</a></footer>
+<dialog id="viewer" aria-label="Figure agrandie" aria-describedby="viewer-caption">
+  <div class="viewer-actions">
+    <button class="minus" aria-label="Réduire" title="Réduire">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <path d="M3 9H15" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+    </button>
+    <input type="range" id="magnification" aria-label="Niveau de zoom" step="any" max="200">
+    <button class="plus" aria-label="Agrandir" title="Agrandir">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false">
+        <path d="M3 9H15M9 3V15" fill="none" stroke="currentColor" stroke-width="2"/>
+      </svg>
+    </button>
+    <output for="magnification" aria-live="off">100%</output>
+    <button class="fit" aria-label="Ajuster à l’écran" title="Ajuster à l’écran">Ajuster</button>
+    <button class="native" aria-label="1:1 — Résolution d’origine" title="Résolution d’origine">1:1</button>
+    <button class="close" aria-label="Fermer la figure" autofocus>
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M5 5L19 19M19 5L5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+  <div class="canvas" tabindex="0" role="region" aria-label="Figure agrandie" aria-describedby="pan-help">
+    <img alt="" draggable="false">
+  </div>
+  <div class="viewer-notes">
+    <div>
+      <p id="viewer-caption" tabindex="0"></p>
+      <p class="guide"><span>Zoom avec la molette ou + / − · Déplacement à la souris ou avec les flèches</span><span>Pincez pour zoomer · Faites glisser pour déplacer</span></p>
+      <span id="pan-help" hidden>Utilisez les flèches pour déplacer la figure et + ou − pour zoomer. Appuyez sur Échap pour fermer.</span>
+    </div>
+    <div class="navigator" hidden>
+      <div class="overview" role="img" aria-label="Vue d’ensemble de la figure">
+        <img alt="" draggable="false"><span></span>
+      </div>
+    </div>
+  </div>
+</dialog>
+<script src="../../../assets/js/viewer.js"></script>
+</body>
+</html>
