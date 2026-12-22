@@ -46,7 +46,7 @@ h1 { font:normal min(7.3vw,102px)/.94 Georgia,serif; letter-spacing:-.069em; mar
 h1 small { font-size:.36em; letter-spacing:-.04em }
 h1 span,h2 svg { color:var(--accent) }
 .role { margin-top:24px; color:var(--link); font-size:clamp(18px,1.8vw,26px); font-weight:500; letter-spacing:-.025em }
-.intro { margin-top:12px; max-width:59ch; font-size:clamp(16px,1.32vw,19px); letter-spacing:-.01em }
+.intro { margin-top:12px; max-width:59ch; font-size:clamp(16px,1.32vw,19px); letter-spacing:-.01em; white-space:pre-line }
 .art { position:relative }
 .art svg { display:block; width:106%; margin-left:-3% }
 section,article { scroll-margin-top:24px }
